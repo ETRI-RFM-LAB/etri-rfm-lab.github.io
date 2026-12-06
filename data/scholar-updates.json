@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T08:01+09:00",
+  "updated": "2026-12-07T08:01+09:00",
   "columns": [
     "ID",
     "논문 제목",
@@ -22,6 +22,39 @@
   ],
   "failed_members": [],
   "items": [
+    {
+      "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal-and Execution-Level Instructions",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aIL0mvoAAAAJ&pagesize=50&sortby=pubdate&citation_for_view=aIL0mvoAAAAJ:bEWYMUwI8FkC",
+      "authors": "Y Choi, W Yun, J Shin, J Kim, BO Han",
+      "venue": "arXiv preprint arXiv:2612.05026",
+      "year": 2026,
+      "members": [
+        "ByungOk Han",
+        "Woo-han Yun"
+      ],
+      "link": "",
+      "first_seen": "2026-12-07",
+      "row": [
+        "",
+        "HuGEM: A Humanoid Manipulation Dataset with Paired Goal-and Execution-Level Instructions",
+        "",
+        "Y Choi, W Yun, J Shin, J Kim, BO Han",
+        "Y Choi",
+        "",
+        "2026",
+        "",
+        "arXiv preprint arXiv:2612.05026",
+        "FALSE",
+        "FALSE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
     {
       "title": "디지털 트윈 기반 실· 가상 연계 로봇 시연 데이터 생성 및 궤적 생성 기반 가상 데이터 증강",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aIL0mvoAAAAJ&pagesize=50&sortby=pubdate&citation_for_view=aIL0mvoAAAAJ:4JMBOYKVnBMC",
