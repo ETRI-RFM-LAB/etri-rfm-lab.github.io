@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:01+09:00",
+  "updated": "2026-12-15T08:01+09:00",
   "columns": [
     "ID",
     "논문 제목",
@@ -22,6 +22,38 @@
   ],
   "failed_members": [],
   "items": [
+    {
+      "title": "구조화된 RLAIF 를 활용한 보행 상황 설명 VLM 의 성능 개선",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aIL0mvoAAAAJ&pagesize=50&sortby=pubdate&citation_for_view=aIL0mvoAAAAJ:TFP_iSt0sucC",
+      "authors": "윤우한， 서범수， 한병옥",
+      "venue": "제어로봇시스템학회 국내학술대회 논문집, 895-896",
+      "year": 2026,
+      "members": [
+        "ByungOk Han"
+      ],
+      "link": "",
+      "first_seen": "2026-12-15",
+      "row": [
+        "",
+        "구조화된 RLAIF 를 활용한 보행 상황 설명 VLM 의 성능 개선",
+        "Accept",
+        "윤우한， 서범수， 한병옥",
+        "윤우한， 서범수， 한병옥",
+        "",
+        "2026",
+        "학회",
+        "제어로봇시스템학회 국내학술대회 논문집, 895-896",
+        "FALSE",
+        "FALSE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
     {
       "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal-and Execution-Level Instructions",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aIL0mvoAAAAJ&pagesize=50&sortby=pubdate&citation_for_view=aIL0mvoAAAAJ:bEWYMUwI8FkC",
