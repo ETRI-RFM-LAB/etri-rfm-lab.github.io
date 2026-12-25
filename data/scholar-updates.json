@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:01+09:00",
+  "updated": "2026-12-26T08:01+09:00",
   "columns": [
     "ID",
     "논문 제목",
@@ -22,6 +22,38 @@
   ],
   "failed_members": [],
   "items": [
+    {
+      "title": "휴머노이드 로봇에서 비동기 다중 센서 스트림의 샘플링 시간 오차 모델링",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aIL0mvoAAAAJ&pagesize=50&sortby=pubdate&citation_for_view=aIL0mvoAAAAJ:k_IJM867U9cC",
+      "authors": "강상승， 한병옥",
+      "venue": "정보 및 제어 학술 대회 (CICS) 2026, 458-459",
+      "year": 2026,
+      "members": [
+        "ByungOk Han"
+      ],
+      "link": "",
+      "first_seen": "2026-12-26",
+      "row": [
+        "",
+        "휴머노이드 로봇에서 비동기 다중 센서 스트림의 샘플링 시간 오차 모델링",
+        "Accept",
+        "강상승， 한병옥",
+        "강상승， 한병옥",
+        "",
+        "2026",
+        "학회",
+        "정보 및 제어 학술 대회 (CICS) 2026, 458-459",
+        "FALSE",
+        "FALSE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
     {
       "title": "구조화된 RLAIF 를 활용한 보행 상황 설명 VLM 의 성능 개선",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=aIL0mvoAAAAJ&pagesize=50&sortby=pubdate&citation_for_view=aIL0mvoAAAAJ:TFP_iSt0sucC",
